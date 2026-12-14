@@ -1,14 +1,16 @@
 import { useState } from 'react';
+import bearWelcomeImg from '../assets/images/bear_hero_welcome_1797223249139.jpg';
+import bearQuizImg from '../assets/images/bear_quiz_cheer_1797223252065.jpg';
 
 export type BearImageKey = 'welcome' | 'guide' | 'device' | 'quiz';
 
 const IMAGE_ASSET_MAP: Partial<Record<BearImageKey, { src: string; alt: string }>> = {
   welcome: {
-    src: '/src/assets/images/bear_hero_welcome_1797223249139.jpg',
+    src: bearWelcomeImg,
     alt: 'น้องหมีโกโก้สวมแว่นตาถือแท็บเล็ตเตรียมต้อนรับเข้าสู่แบบสอบถามความรู้ AI'
   },
   quiz: {
-    src: '/src/assets/images/bear_quiz_cheer_1797223252065.jpg',
+    src: bearQuizImg,
     alt: 'น้องหมีโกโก้สวมหมวกรับปริญญาถือดาวทองให้กำลังใจในการทำข้อสอบ'
   }
 };
